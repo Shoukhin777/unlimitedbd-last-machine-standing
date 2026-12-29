@@ -1,0 +1,11 @@
+# Last Machine Standing
+
+> Let exactly one of several machines run shared jobs, even when only one is left, without a quorum.
+
+- README.md: purpose, setup and limits
+- core.py
+- test_tool.py
+- tool.py
+
+Limits: While the witness is unreachable, no machine is in charge after 110 seconds. It decides who runs a job; it does not copy your data.
+What it touches: `run` starts and stops the command you give it. `witness` opens one port.
